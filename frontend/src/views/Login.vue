@@ -33,7 +33,7 @@
 
 			<div v-else class="flex h-screen w-screen flex-col justify-center bg-white">
 				<div class="flex flex-col mx-auto gap-3 items-center">
-					<img src="/assets/hrms/manifest/vulance-logo.png" alt="Vulance" class="h-10 w-auto" />
+					<img :src="'/assets/hrms/manifest/vulance-logo.png'" alt="Vulance" class="h-10 w-auto" />
 					<div class="text-3xl font-semibold text-gray-900 text-center">
 						{{ __("Login to Vulance EMP") }}
 					</div>
